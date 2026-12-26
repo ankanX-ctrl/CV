@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8000/api/v1/resumes/6b2ffcd7231df25c5587f509
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Updated Software Developer Resume\",\r
+
+    \    \"summary\": \"Passionate developer skilled in MERN stack and AI integration.\"\r
+
+    }"
+order: 4000

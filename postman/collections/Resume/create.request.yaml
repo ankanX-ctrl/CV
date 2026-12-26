@@ -1,0 +1,27 @@
+$kind: http-request
+url: http://localhost:8000/api/v1/resumes
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"My Software Developer Resume\",\r
+
+    \    \"templateId\": \"modern\",\r
+
+    \    \"personalInfo\": {\r
+
+    \        \"fullName\": \"Alex Morgan\",\r
+
+    \        \"email\": \"alex@example.com\",\r
+
+    \        \"phone\": \"9876543210\",\r
+
+    \        \"location\": \"India\"\r
+
+    \    },\r
+
+    \    \"summary\": \"Aspiring Software Developer with experience in React and Node.js.\"\r
+
+    }"
+order: 2000

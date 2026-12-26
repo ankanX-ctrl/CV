@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8000/api/v1/upload/profile-image
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src:
+        - /E:/Profile_Pic.jpeg
+      description: ""
+      disabled: false
+order: 1000

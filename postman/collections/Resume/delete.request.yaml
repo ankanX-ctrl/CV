@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8000/api/v1/resumes/6b2ffcd7231df25c5587f509
+method: DELETE
+order: 5000

@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8000/api/v1/ai/improve-content
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"content\": \"I made a website using React and Node.js.\",\r
+
+    \    \"section\": \"Project Description\"\r
+
+    }"
+order: 1000
