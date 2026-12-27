@@ -8,6 +8,8 @@ import crypto from "crypto";
 import { sendPasswordResetEmail } from "../services/email.service.js";
 import { generateCsrfToken } from "../config/csrf.js";
 
+const googleClient = new OAuth2Client(process.env.GOOGLE_CLIENT_ID);
+
 // REGISTER USER
 export const registerUser = async (req, res) => {
     try {

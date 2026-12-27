@@ -20,7 +20,7 @@ const startServer = async () => {
         await transporter.verify();
         console.log("SMTP Server is ready");
 
-        server = app.listen(PORT, () => {
+        server = app.listen(PORT,() => {
             console.log(`Server running on port ${PORT}`);
         });
 

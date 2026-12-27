@@ -86,7 +86,7 @@ export const exportResumeDOCX = async (req, res) => {
 
         return res.status(500).json({
             success: false,
-            message: "Failed to generate Word document"
+            message: error instanceof Error ? error.message : "Failed to generate Word document"
         });
     }
 };
